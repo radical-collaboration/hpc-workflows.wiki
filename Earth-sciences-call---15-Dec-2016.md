@@ -15,3 +15,13 @@ Approach **A** leads to some duration of the pilot spent with 0 utilization of r
 * Will be sending out an RP example to help understand the pilot concept in which we look at
    * number tasks * number of cores/task = total no. of cores acquired 
    * number tasks * number of cores/task > total no. of cores acquired
+
+
+# TODOs
+
+* VB: Send the RP example (Nt >> Nr)
+* VB: Work on extending the current example with different parameters ( details in email thread with Matthieu)
+* VB: Work towards an example that can use multiple HPCs
+
+Next meeting: TBD over emails
+* VB: 
