@@ -23,5 +23,4 @@ Approach **A** leads to some duration of the pilot spent with 0 utilization of r
 * VB: Work on extending the current example with different parameters ( details in email thread with Matthieu)
 * VB: Work towards an example that can use multiple HPCs
 
-Next meeting: TBD over emails
-* VB: 
+**Next meeting: TBD over emails**
