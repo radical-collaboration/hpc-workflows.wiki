@@ -19,9 +19,9 @@ Approach **A** leads to some duration of the pilot spent with 0 utilization of r
 
 # TODOs
 
-* VB: Send the RP example (Nt >> Nr)
+* VB: Send the RP example (Nt >> Nr) [Done on 12/16/2016]
 * VB: Work on extending the current example with different parameters ( details in email thread with Matthieu)
-From email (Matthieu):
+From email (Matthieu): [Due on 1/1/2017]
 
 ```
 For the next step, it would be nice to be able to:
@@ -34,6 +34,6 @@ For the next step, it would be nice to be able to:
 In https://github.com/radical-cybertools/radical.ensemblemd/blob/usecase/seisflow/examples/usecase_seisflow/regional_Greece_small/input_data/DATA/Par_file#L287
 ```
 
-* VB: Work towards an example that can use multiple HPCs
+* VB: Work towards an example that can use multiple HPCs [TBD]
 
 **Next meeting: TBD over emails**
