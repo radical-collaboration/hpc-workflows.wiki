@@ -21,18 +21,15 @@ Approach **A** leads to some duration of the pilot spent with 0 utilization of r
 
 * VB: Send the RP example (Nt >> Nr)
 * VB: Work on extending the current example with different parameters ( details in email thread with Matthieu)
-From email:
+From email (Matthieu):
 
 ```
 For the next step, it would be nice to be able to:
 
-·         Launch “mesfem” only once. Its output is used by all instances of “specfem” and it needs to be run only once per iteration
-
-·         Reproduce what you did with the mockup version, that is using the “simultaneous run” feature. That is setting
-
-o    NUMBER_OF_SIMULTANEOUS_RUNS = 2  (for instance)
-
-o   BROADCAST_SAME_MESH_AND_MODEL   = .true.
+· Launch “mesfem” only once. Its output is used by all instances of “specfem” and it needs to be run only once per iteration
+· (Matthieu) Reproduce what you did with the mockup version, that is using the “simultaneous run” feature. That is setting:
+  o NUMBER_OF_SIMULTANEOUS_RUNS = 2  (for instance)
+  o BROADCAST_SAME_MESH_AND_MODEL = .true.
 
 In https://github.com/radical-cybertools/radical.ensemblemd/blob/usecase/seisflow/examples/usecase_seisflow/regional_Greece_small/input_data/DATA/Par_file#L287
 ```
