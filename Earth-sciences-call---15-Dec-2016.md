@@ -20,8 +20,8 @@ Approach **A** leads to some duration of the pilot spent with 0 utilization of r
 # TODOs
 
 * ~~VB: Send the RP example (Nt >> Nr)~~ [Done on 12/16/2016]
-* VB: Work on extending the current example with different parameters ( details in email thread with Matthieu)
-From email (Matthieu): [Due on 1/1/2017]
+* ~~VB: Work on extending the current example with different parameters ( details in email thread with Matthieu)
+From email (Matthieu):~~ [Done on 12/25/2016][Due on 1/1/2017]
 
 ```
 For the next step, it would be nice to be able to:
