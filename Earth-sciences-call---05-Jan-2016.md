@@ -3,7 +3,7 @@
 ## TODO
 
 * Long term: Work towards an example that can use multiple HPCs [TBD] 
-* Move current setup to Titan [Due 19 Jan 2017]
+* Move current setup to Titan [Due 22 Jan 2017]
 * Once setup in running on Titan, add adjoint simulation to the workflow before going towards post-processing. [Due after above step is done]
 * Some guidelines for specfem group to make the executables more robust -- support argument based approaches for data locations/names (not sure how to move this forward - comments/suggestions ?)
 
