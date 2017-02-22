@@ -1,6 +1,6 @@
 # Notes
 
-## Todos
+## Action items
 
 * RU: Move the existing forward simulations setup to Titan
 * RU: Add pre-processing section to the workflow
@@ -30,7 +30,7 @@ simpy.create_processing_tables(config)
 simpy.generate_default_paths(config,paths)
 ```
 
-
+## Discussion
 
 ## Previous work
 
