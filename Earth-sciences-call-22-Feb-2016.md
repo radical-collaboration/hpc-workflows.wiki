@@ -6,7 +6,7 @@
 * RU: Add pre-processing section to the workflow
 * RU: Add adjoint simulations to the workflow - setup is same as forward simulations
 * PSU: Populate the requirements document - [Link](https://docs.google.com/document/d/1kxX0sucCNJtbjAONr-yP4JtLz7KhOmj9wqATPM8kO3w/edit#)
-* RU: Provide requirements document to Princeton - [Link](https://docs.google.com/document/d/1EjUKJxsNNISBwZ9IXERyiCAISKb25mEwjhyi1gePCDk/edit?usp=sharing)
+* RU/Princeton: Create and share requirements document for Princeton as well
 
 ## Activity
 
