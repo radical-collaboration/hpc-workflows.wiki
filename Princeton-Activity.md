@@ -1,5 +1,6 @@
 ## Status
 Support Seisflow workflow:
+
                    ---------------
                    | Forward     |      <--------- Done (Stages 1,2 in the script)
                    | Simulations |
