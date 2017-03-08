@@ -1,12 +1,15 @@
 # Project Meetings
 
-Project's partners meet every other week on teleconference call. Participants:
-* PR  - Princeton 
-* PSU - Penn State University
-* RU  - Rutgers
+Project's partners meet every other week on teleconference call. 
 
-* When: Wednesday 2pm--3pm E
-* Where: http://bit.ly/radical-collab
+Participants:
+* PR - Princeton 
+* PSU - Penn State University
+* RU - Rutgers
+
+Time and location:
+* Wednesday 2pm--3pm E
+* http://bit.ly/radical-collab
 
 ## Minutes and agendas
 * [[Call 08-Mar-2017|Call-08-Mar-2017]]
