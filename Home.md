@@ -1,4 +1,10 @@
 Welcome to the hpc-workflows wiki. This is the landing page for the "Ensemble Toolkit for Earth Sciences: The Power of Many"
 
+Activities:
+* [[Princeton|Princeton Activity]]
+* [[Penn State|Penn State Activity]]
+* [[Rutgers|Rutgers Activity]]
+
+Resources:
 * Seismic Physics:
 * [AnEn-Climate Science](https://github.com/radical-collaboration/hpc-workflows/wiki/AnEn-Climate):
