@@ -1,6 +1,6 @@
 PR - Princeton; PSU - Penn State University; RU - Rutgers
 
-- [ ] 02/22/2017-**PSU**: Access to RU on Yellowstone, Allocation proposal for Cheyenne
+- [ ] 02/22/2017-**PSU**: Access to RU on Yellowstone/PSU cluster, Allocation proposal for Cheyenne
 - [ ] 02/22/2017-**RU**: Move the existing forward simulations setup to Titan
 - [ ] 02/22/2017-**RU**: Add pre-processing section to the workflow
   - [ ] 02/22/2017-**RU**: Add adjoint simulations to the workflow. Setup is same as forward simulations (to be done after pre-processing)
