@@ -1,5 +1,3 @@
-# Project Meetings
-
 Project's partners meet every other week on teleconference call. 
 
 Participants:
