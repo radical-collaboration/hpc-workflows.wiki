@@ -5,11 +5,15 @@
 
 # Working on
 
-* Some scale experiments with the seisflow workflow (forward simulations, small Greece example). Will share soon.
-* Integrating simpy with entk
+* Some scale experiments with the seisflow workflow (forward simulations, small Greece example). Will share soon [Pending]
+* Integrating simpy/preprocessing with entk
+    * [Sequence of substages](https://github.com/radical-collaboration/hpc-workflows/blob/master/docs/figs/Preprocessing%20-%20Sequence%20of%20substages.pdf) - to be confirmed with Wenjie/Matthieu
+    * [Base script](https://github.com/radical-collaboration/hpc-workflows/blob/master/scripts/regional_Greece_small/preprocessing/runme.py)
+
 
 # Issues
 
 * Titan issue [1235](https://github.com/radical-cybertools/radical.pilot/issues/1235)
+* EnTK issue [186](https://github.com/radical-cybertools/radical.ensemblemd/issues/186) by Weiming
 
 # Resouces
