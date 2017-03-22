@@ -1,7 +1,12 @@
 **Attendees**: 
 Princeton, Rutgers, Yaakoub, PSU
 
-**[[Actions|Actions]]**
+**Actions**
+
+* [Open](https://github.com/radical-collaboration/hpc-workflows/issues?q=is%3Aopen+is%3Aissue+label%3AAction) 
+* [Princeton](https://github.com/radical-collaboration/hpc-workflows/issues?q=is%3Aopen+is%3Aissue+label%3AAction+label%3APrinceton)
+* [Penn State](https://github.com/radical-collaboration/hpc-workflows/issues?q=is%3Aopen+is%3Aissue+label%3AAction+label%3A"Penn+State")
+* [Rutgers](https://github.com/radical-collaboration/hpc-workflows/issues?q=is%3Aopen+is%3Aissue+label%3AAction+label%3ARutgers)
 
 **Items**:
 
