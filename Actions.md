@@ -1,5 +1,9 @@
-PR - Princeton; PSU - Penn State University; RU - Rutgers
+PR - Princeton; PSU - Penn State University; RU - Rutgers; YK - Yaakoub
 
+- [ ] 03/22/2017-**YK**: Create account on Titan
+- [ ] 03/22/2017-**RU**: Create a CU for RP for PR use case and start Titan testing
+- [ ] 03/22/2017-**RU/PR/PSU**: Provide description of scientific problem for IPDPS paper
+- [ ] 03/22/2017-**RU/PR/PSU**: Provide description for abstract 
 - [ ] 03/22/2017-**RU**: Report back about state of RP GPU support on Titan 
 - [ ] 03/22/2017-**RU**: Make repository/wiki private
 - [ ] 02/22/2017-**RU**: Move the existing forward simulations setup to Titan
