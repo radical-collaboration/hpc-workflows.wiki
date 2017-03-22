@@ -15,6 +15,8 @@ Princeton, Rutgers, Yaakoub, PSU
 * [[Penn State|Penn State Activity]]
 * [[Rutgers|Rutgers Activity]]
 
+**Any Other Business**:
+None
 
 **Minutes**:
 
@@ -32,5 +34,3 @@ Princeton, Rutgers, Yaakoub, PSU
     * gpu only is ok, preferable to even have gpus only 
 
 * Internal action item for RU to test GPU capability for RP
-
-**Any Other Business**:
