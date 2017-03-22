@@ -1,6 +1,7 @@
-* Princeton [actions](https://github.com/radical-collaboration/hpc-workflows/issues?q=is%3Aopen+is%3Aissue+label%3AAction+label%3APrinceton)
-* Penn State [actions](https://github.com/radical-collaboration/hpc-workflows/issues?q=is%3Aopen+is%3Aissue+label%3AAction+label%3A"Penn+State")
-* Rutgers [actions](https://github.com/radical-collaboration/hpc-workflows/issues?q=is%3Aopen+is%3Aissue+label%3AAction+label%3ARutgers)
+* All open [actions](https://github.com/radical-collaboration/hpc-workflows/issues?q=is%3Aopen+is%3Aissue+label%3AAction) 
+* Princeton open [actions](https://github.com/radical-collaboration/hpc-workflows/issues?q=is%3Aopen+is%3Aissue+label%3AAction+label%3APrinceton)
+* Penn State open [actions](https://github.com/radical-collaboration/hpc-workflows/issues?q=is%3Aopen+is%3Aissue+label%3AAction+label%3A"Penn+State")
+* Rutgers open [actions](https://github.com/radical-collaboration/hpc-workflows/issues?q=is%3Aopen+is%3Aissue+label%3AAction+label%3ARutgers)
 
 * Closed [actions](https://github.com/radical-collaboration/hpc-workflows/issues?utf8=%E2%9C%93&q=is%3Aclosed%20is%3Aissue%20label%3AAction%20)
 
