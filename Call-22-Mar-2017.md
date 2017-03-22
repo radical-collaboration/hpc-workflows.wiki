@@ -1,5 +1,5 @@
 **Attendees**: 
-
+Princeton, Rutgers, Yaakoub, PSU
 
 **[[Actions|Actions]]**
 
