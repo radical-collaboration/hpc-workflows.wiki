@@ -13,6 +13,6 @@
 
 * [[Princeton|Princeton Activity]]
 * [[Penn State|Penn State Activity]]
-* [[Rutgers|Rutgers]]
+* [[Rutgers|Rutgers Activity]]
 
 **Any Other Business**:
