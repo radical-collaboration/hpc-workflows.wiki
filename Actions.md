@@ -1,5 +1,6 @@
 PR - Princeton; PSU - Penn State University; RU - Rutgers
 
+- [ ] 03/22/2017-**RU**: Make repository/wiki private
 - [ ] 02/22/2017-**PSU**: Access to RU on Yellowstone/PSU cluster, Allocation proposal for Cheyenne
 - [ ] 02/22/2017-**RU**: Move the existing forward simulations setup to Titan
 - [ ] 02/22/2017-**RU**: Add pre-processing section to the workflow
