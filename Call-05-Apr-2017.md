@@ -10,7 +10,7 @@
 
 **Discussion Items**:
 
-* EmTK adoption: requirements and DB integration.
+* EnTK adoption: requirements and DB integration.
 * Paper submission to IEEE International Parallel & Distributed Processing Symposium (IPDPS) Conference in September 2017
 * Use case descriptions PSU.
 
