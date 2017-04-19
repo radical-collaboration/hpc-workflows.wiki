@@ -26,3 +26,12 @@ Rutgers, PU, PSU
 * [[Rutgers|Rutgers Activity]]
 
 **AOB**:
+
+**Notes**:
+
+* PU: Matthieu/Wenjie to provide specfem compilation instructions for OpenMPI
+* PSU: Guido/Weiming to iterate on the usecase document
+* RU: Study PSU usecase document + follow up with any questions/comments on the PSU usecase document
+* RU: Analysis stage completion on Stampede by May 3
+* All: Functional requirements to be specified in terms of the stage of the workflow that they apply to.
+
