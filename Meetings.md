@@ -1,7 +1,7 @@
 Project's partners meet every other week on teleconference call. 
 
 Participants:
-* PR - Princeton 
+* PU - Princeton 
 * PSU - Penn State University
 * RU - Rutgers
 
