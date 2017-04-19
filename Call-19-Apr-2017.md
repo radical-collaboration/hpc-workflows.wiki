@@ -1,5 +1,5 @@
 **Attendees**: 
-Rutgers, PR, PSU
+Rutgers, PU, PSU
 
 **Actions Review**
 
