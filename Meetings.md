@@ -10,7 +10,7 @@ Time and location:
 * http://bit.ly/radical-collab
 
 ## Minutes and agendas
-* [[Call 03-May-2017|Call-03-May-2017]]
+* [[Meeting Rutgers and PU 03-May-2017|Meeting-Rutgers-and-PU-03-May-2017]]
 * [[Call 19-Apr-2017|Call-19-Apr-2017]]
 * [[Call 05-Apr-2017|Call-05-Apr-2017]]
 * [[Call 22-Mar-2017|Call-22-Mar-2017]]
