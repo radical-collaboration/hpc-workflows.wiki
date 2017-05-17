@@ -9,7 +9,10 @@
 
 **Discussion Items**:
 
-* Report PSU-RU dev week 
+* Report PSU-RU dev week
+* Review use cases and SRS
+* Review and discuss science drivers for the paper
+* Poster for the EarthCube meeting
 
 **Activity Reports**:
 
