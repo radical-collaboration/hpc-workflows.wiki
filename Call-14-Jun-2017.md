@@ -36,5 +36,3 @@
     * working towards Rhea support and GPU support
     * working on documentation
 * Discussion of experiments for the paper pending. To be picked up in the next meeting with more participants.
-
-Please note: Added 'paper-critical' label to relevant tickets
