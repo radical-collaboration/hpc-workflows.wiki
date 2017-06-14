@@ -22,4 +22,19 @@
 * [[Penn State|Penn State Activity]]
 * [[Rutgers|Rutgers Activity]]
 
-**AOB**:
+**AOB**: None
+
+**Minutes**:
+
+* PSU: discussing changes to their usecase, use case document is under edit mode. SRS is on hold.
+* PU usecase:
+    * Initially useful to start with four scripts/components - forward simulations, analysis, adjoint simulations, post-analysis. It will be helpful to look into individual results. Integrating all of that into one script for automation can be one of the end goals.
+    * Using the CPU version instead of the GPU version for the simulations might be possible but the experiments need to be downscaled. PU to internally discuss.
+* PU: to look at the SRS document to make sure everything is as expected so that we can sign-off
+* RU: 
+    * send initial EnTK script for forward simulations on Titan using CPU.
+    * working towards Rhea support and GPU support
+    * working on documentation
+* Discussion of experiments for the paper pending. To be picked up in the next meeting with more participants.
+
+Please note: Added 'paper-critical' label to relevant tickets
