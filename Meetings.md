@@ -10,6 +10,7 @@ Time and location:
 * http://bit.ly/radical-collab
 
 ## Minutes and agendas
+* [[Call 28-Jun-2017|Call-28-Jun-2017]]
 * [[Call 14-Jun-2017|Call-14-Jun-2017]]
 * [[Call 31-May-2017|Call-31-May-2017]]
 * [[Call 17-May-2017|Call-17-May-2017]]
