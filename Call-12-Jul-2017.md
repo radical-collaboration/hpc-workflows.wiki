@@ -1,4 +1,5 @@
 **Attendees**: 
+PU, PSU, RU
 
 **Actions Review**
 
@@ -22,5 +23,4 @@
 * [[Rutgers|Rutgers Activity]]
 
 **AOB**: 
-
-**Minutes**:
+None
