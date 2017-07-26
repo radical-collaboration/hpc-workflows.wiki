@@ -10,6 +10,7 @@
 **Discussion Items**:
 
 * Demo EnTK PU and PSU use cases
+** https://www.youtube.com/watch?v=3UFYTISYYsU
 * Paper IPDPS, [draft](https://docs.google.com/document/d/1mX_Z5Nto-nJerRKFF-EyiUhQJKDKA_7aCKrBz8GGlUo/)
 * NSF report Y1
 
