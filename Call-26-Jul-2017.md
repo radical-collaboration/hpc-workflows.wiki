@@ -1,0 +1,24 @@
+**Attendees**: 
+
+**Actions Review**
+
+* [Open](https://github.com/radical-collaboration/hpc-workflows/issues?q=is%3Aopen) 
+* [PU](https://github.com/radical-collaboration/hpc-workflows/issues?q=is%3Aopen+label%3APrinceton)
+* [PSU](https://github.com/radical-collaboration/hpc-workflows/issues?q=is%3Aopen+label%3A"Penn+State")
+* [Rutgers](https://github.com/radical-collaboration/hpc-workflows/issues?q=is%3Aopen+label%3ARutgers)
+
+**Discussion Items**:
+
+* Demo EnTK PU and PSU use cases
+* Paper IPDPS, [draft](https://docs.google.com/document/d/1mX_Z5Nto-nJerRKFF-EyiUhQJKDKA_7aCKrBz8GGlUo/)
+* NSF report Y1
+
+**Activity Reports**:
+
+* [[Princeton|Princeton Activity]]
+* [[Penn State|Penn State Activity]]
+* [[Rutgers|Rutgers Activity]]
+
+**AOB**: 
+
+**Minutes**:
