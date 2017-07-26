@@ -5,6 +5,10 @@ Activities:
 * [[Penn State|Penn State Activity]]
 * [[Rutgers|Rutgers Activity]]
 
+Papers:
+* EnTK-PY1 [[repository|https://github.com/radical-collaboration/hpc-workflows-paper-y1]] and [[draft| https://docs.google.com/document/d/1mX_Z5Nto-nJerRKFF-EyiUhQJKDKA_7aCKrBz8GGlUo/]] 
+
+
 Resources:
 * Seismic Physics:
 * [AnEn-Climate Science](https://github.com/radical-collaboration/hpc-workflows/wiki/AnEn-Climate):
