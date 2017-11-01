@@ -6,10 +6,12 @@ Participants:
 * RU - Rutgers
 
 Time and location:
+## Minutes and agendas
 * Wednesday 2pm--3pm E
 * http://bit.ly/radical-collab
 
 ## Minutes and agendas
+## Year 2
 * [[Call 29-Nov-2017|Call-29-Nov-2017]]
 * [[Call 01-Nov-2017|Call-01-Nov-2017]]
 
