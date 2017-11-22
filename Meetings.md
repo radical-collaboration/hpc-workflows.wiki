@@ -12,6 +12,7 @@ Time and location:
 
 ## Minutes and agendas
 ## Year 2
+* [[Call 22-Nov-2017|Call-22-Nov-2017]]
 * [[Call 29-Nov-2017|Call-29-Nov-2017]]
 * [[Call 01-Nov-2017|Call-01-Nov-2017]]
 
