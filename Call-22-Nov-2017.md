@@ -8,7 +8,7 @@
 
 **Discussion Items**:
 * Move to production for PU use case.
-* Opportunity for PASC paper.
+* Opportunity for [PASC paper](https://ccgrid2018.seas.gwu.edu/call-for-papers/)
 
 **Activity Reports**:
 * [[Princeton|Princeton Activity]]
