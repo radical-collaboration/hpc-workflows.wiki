@@ -9,6 +9,7 @@
 **Discussion Items**:
 * EnTK Y2 requirements.
 * Plans for domain science papers.
+* Planning f2f meetings.
 
 **Activity Reports**:
 * [[Princeton|Princeton Activity]]
