@@ -9,6 +9,7 @@
 **Discussion Items**:
 * Visit RU at PSU
 * Q2 Y2: goals and objectives for the three tracks of the project
+* Access to Summit-dev and RCT on Cheyenne
 
 **Activity Reports**:
 * [[Princeton|Princeton Activity]]
