@@ -9,6 +9,7 @@ PSU, PU, RU
 
 **Discussion Items**:
 * Activities update
+* Michael use case
 * RU visit to PSU
 
 **Activity Reports**:
