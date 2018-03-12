@@ -1,6 +1,6 @@
 * [[Home|home]]
 * [[Meetings|meetings]]
-* [[Actions|actions]]
+* [[Actions|https://github.com/radical-collaboration/hpc-workflows/issues]]
 * [[Princeton Activity|princeton activity]]
 * [[Penn State Activity|penn state activity]]
 * [[Rutgers Activity|rutgers activity]]
