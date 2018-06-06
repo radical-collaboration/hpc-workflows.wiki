@@ -12,6 +12,7 @@ Time and location:
 
 ## Minutes and agendas
 ## Year 2
+* [[Call 06-Jun-2018|Call-06-Jun-2018]]
 * [[Call 28-Mar-2018|Call-28-Mar-2018]]
 * [[Call 14-Mar-2018|Call-14-Mar-2018]]
 * [[Call 28-Feb-2018|Call-28-Feb-2018]]
