@@ -7,8 +7,8 @@
 * [Rutgers](https://github.com/radical-collaboration/hpc-workflows/issues?q=is%3Aopen+label%3ARutgers)
 
 **Discussion Items**:
+* Princeton update
 * Report Y2 review and discussion
-* Follow up Princeton/Rutgers meeting
 * Activities update
 * Publications update
 
