@@ -8,8 +8,7 @@ Activities:
 Papers:
 * [[Group publications|Group Publications]]
 * [[Domain scientist publications| Science Publications]]
-Reports:
-* NSF Y1 [[draft|https://docs.google.com/document/d/1hQrSOEThHw0awHHYQ3WepRb_ofCOsrefxdOHuwemNmI/edit]]
+* [[Reports|Reports]]
 
 Resources:
 * Seismic Physics:
