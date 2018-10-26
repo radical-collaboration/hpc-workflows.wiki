@@ -11,5 +11,5 @@ Papers:
 * [[Reports|Reports]]
 
 Resources:
-* Seismic Physics:
-* [AnEn-Climate Science](https://github.com/radical-collaboration/hpc-workflows/wiki/AnEn-Climate):
+* Seismic Physics
+* [AnEn-Climate Science](https://github.com/radical-collaboration/hpc-workflows/wiki/AnEn-Climate)
