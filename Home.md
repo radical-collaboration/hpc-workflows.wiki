@@ -6,8 +6,8 @@ Activities:
 * [[Rutgers|Rutgers Activity]]
 
 Papers:
-* EnTK-PY1 [[repository|https://github.com/radical-collaboration/hpc-workflows-paper-y1]], [[draft|https://docs.google.com/document/d/1mX_Z5Nto-nJerRKFF-EyiUhQJKDKA_7aCKrBz8GGlUo/]], and [[IPDPS 2018 conference|http://www.ipdps.org/]]
-
+* [[Group publications|Group Publications]]
+* [[Domain scientist publications| Science Publications]]
 Reports:
 * NSF Y1 [[draft|https://docs.google.com/document/d/1hQrSOEThHw0awHHYQ3WepRb_ofCOsrefxdOHuwemNmI/edit]]
 
