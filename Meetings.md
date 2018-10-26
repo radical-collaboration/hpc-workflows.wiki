@@ -12,6 +12,7 @@ Time and location:
 
 ## Minutes and agendas
 ## Year 3
+* [[Meeting Rutgers and PSU 26-Oct-2018|Meeting-Rutgers-and-PSU-26-Oct-2018]]
 * [[Call 10-Oct-2018|Call-10-Oct-2018]]
 ## Year 2
 * [[Call 26-Sep-2018|Call-26-Sep-2018]]
