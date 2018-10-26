@@ -47,8 +47,11 @@ Note: Steps **1-3** to use small scale but real data
 ## 4. Experiments with all data at full scale on Cheyenne
 
 - [ ] Requirements:
-    * 
+    * TBD
 - [ ] Experiment design
+    * TBD
 
+## 5. Opportunities for adaptive execution
 
+    * TBD
 
