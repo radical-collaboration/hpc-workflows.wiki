@@ -4,6 +4,8 @@
 * Notes from F2F meeting (Oct 26 2018): https://docs.google.com/document/d/1roJlvnUH1q-fO5TtInwQgMwhhr7020IGUbbIEF-6zS8/edit#heading=h.m15tpj9gerf4
 * Cheyenne guide: https://www2.cisl.ucar.edu/resources/computational-systems/cheyenne/cheyenne
 * EnTK version: 0.7.6 (released), [Docs](https://radicalentk.readthedocs.io/en/latest/)
+* Website: https://weiming-hu.github.io/AnalogsEnsemble/
+* Github repo: https://github.com/Weiming-Hu/AnalogsEnsemble
 * Similarity kernel version:
 * Selection kernel version:
 
