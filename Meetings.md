@@ -7,7 +7,7 @@ Participants:
 
 Time and location:
 ## Minutes and agendas
-* Wednesday 4pm--5pm E
+* Friday 2pm--3pm E
 * http://bit.ly/radical-collab
 
 ## Minutes and agendas
