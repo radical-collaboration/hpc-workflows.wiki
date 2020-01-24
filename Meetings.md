@@ -12,6 +12,7 @@ Time and location:
 
 ## Minutes and agendas
 ## Year 3
+* [[Call 24-Jan-2020|Call-24-Jan-2020]]
 * [[Call 20-Dec-2019|Call-20-Dec-2019]]
 * [[Call 06-Dec-2019|Call-06-Dec-2019]]
 * [[Call 15-Nov-2019|Call-15-Nov-2019]]
