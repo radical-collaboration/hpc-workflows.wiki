@@ -6,16 +6,17 @@ Participants:
 * RU - Rutgers
 
 Time and location:
-## Minutes and agendas
 * Friday 2pm--3pm E
 * http://bit.ly/radical-collab
 
 ## Minutes and agendas
-## Year 3
+## Year 4
 * [[Call 24-Jan-2020|Call-24-Jan-2020]]
 * [[Call 20-Dec-2019|Call-20-Dec-2019]]
 * [[Call 06-Dec-2019|Call-06-Dec-2019]]
 * [[Call 15-Nov-2019|Call-15-Nov-2019]]
+
+## Year 3
 * [[Call 16-Oct-2019|Call-16-Oct-2019]]
 * [[Call 02-Oct-2019|Call-02-Oct-2019]]
 * [[Call 18-Sep-2019|Call-18-Sep-2019]]
@@ -40,9 +41,10 @@ Time and location:
 * [[Call 05-Dec-2018|Call-05-Dec-2018]]
 * [[Call 21-Nov-2018|Call-21-Nov-2018]]
 * [[Call 07-Nov-2018|Call-07-Nov-2018]]
+
+## Year 2
 * [[Meeting Rutgers and PSU 26-Oct-2018|Meeting-Rutgers-and-PSU-26-Oct-2018]]
 * [[Call 10-Oct-2018|Call-10-Oct-2018]]
-## Year 2
 * [[Call 26-Sep-2018|Call-26-Sep-2018]]
 * [[Call 12-Sep-2018|Call-12-Sep-2018]]
 * [[Call 29-Aug-2018|Call-29-Aug-2018]]
