@@ -1,0 +1,14 @@
+* Meeting venue: http://bit.ly/radical-collab
+* Start time: 9:30am E
+
+# Agenda
+
+* Supporting RADICAL-Cybertools (RCT) on Tiger:
+  - RADICAL account issues: re-enabling access to the machine
+  - Verify that the application has deployed by Princeton finds the correct GPU mapping when executed via RTC.
+  - Hands on session to address outstanding issues and run the application
+
+* Executing Princeton workflow on Summit:
+  - Tickets review and triage of the current issues
+  - Confirming requirements: did they change since Titan?
+  - Possible hands on session to enable initial testing
