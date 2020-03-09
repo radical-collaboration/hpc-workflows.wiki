@@ -3,6 +3,9 @@
 
 # Agenda
 
+* Presentation from Princeton
+  - Wenjie and Lucas will shows some slides at the beginning of the meeting. It would take about 20 mins. We will summarize our usage patterns on Summit and Tiger, and also some potential issues and concerns.
+
 * Supporting RADICAL-Cybertools (RCT) on Tiger:
   - RADICAL account issues: re-enabling access to the machine
   - Verify that the application has deployed by Princeton finds the correct GPU mapping when executed via RTC.
