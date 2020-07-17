@@ -7,7 +7,7 @@ Participants:
 
 Time and location:
 * Friday 2pm--3pm E
-* http://bit.ly/radical-collab
+* https://rutgers.webex.com/webappng/sites/rutgers/meeting/download/0a2b3c06276e497793976303d7ea086c?siteurl=rutgers&MTID=mc47c5841a92b47039c9e8a6787759e28
 
 ## Minutes and agendas
 ## Year 4
